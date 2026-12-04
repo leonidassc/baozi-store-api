@@ -4,6 +4,11 @@ API RESTful para a **Baozi Store**, uma loja fictícia de pãezinhos chineses re
 
 Atividade Prática da disciplina **Desenvolvimento Web Back End**, do curso de Engenharia de Software da UNINTER.
 
+<p align="center">
+  <img src="docs/images/produto-controller.png" height="320" alt="Código do ProdutoController no IntelliJ IDEA">
+  <img src="docs/images/postman-produtos.png" height="320" alt="Resposta da API de produtos no Postman">
+</p>
+
 ## Funcionalidades
 
 CRUD completo para os três recursos:
