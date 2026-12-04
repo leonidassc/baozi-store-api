@@ -4,11 +4,6 @@ API RESTful para a **Baozi Store**, uma loja fictícia de pãezinhos chineses re
 
 Atividade Prática da disciplina **Desenvolvimento Web Back End**, do curso de Engenharia de Software da UNINTER.
 
-<p align="center">
-  <img src="docs/images/produto-controller.png" height="320" alt="Código do ProdutoController no IntelliJ IDEA">
-  <img src="docs/images/postman-produtos.png" height="320" alt="Resposta da API de produtos no Postman">
-</p>
-
 ## Funcionalidades
 
 CRUD completo para os três recursos:
@@ -24,6 +19,8 @@ CRUD completo para os três recursos:
 - Spring Boot
 - Spring Data JPA
 - MySQL
+- Gradle
+- Lombok
 - IntelliJ IDEA, DBeaver e Postman (desenvolvimento, banco de dados e testes)
 
 ## Estrutura
@@ -73,10 +70,10 @@ A senha do banco é lida da variável de ambiente `DB_PASSWORD`. Defina-a antes 
 4. Inicie a aplicação:
 
 ```bash
-./mvnw spring-boot:run
+./gradlew bootRun
 ```
 
-No Windows: `mvnw.cmd spring-boot:run`
+No Windows (PowerShell): `.\gradlew.bat bootRun`
 
 URL base: `http://localhost:8080`
 
@@ -93,11 +90,17 @@ Substitua `{recurso}` por `clientes`, `produtos` ou `pedidos`.
 | `PATCH` | `/{recurso}/{id}` | Atualizar parte | 200 / 404 |
 | `DELETE` | `/{recurso}/{id}` | Excluir | 204 / 404 |
 
+## Exemplo no Postman
+
+`GET /produtos` retornando os produtos cadastrados:
+
+![Resposta da API de produtos no Postman](docs/images/postman-produtos.png)
+
 ## Dados de teste
 
 Os IDs abaixo consideram um banco vazio. Cadastre clientes e produtos antes dos pedidos.
 
-### 1. Clientes — `POST /clientes`
+### 1. Clientes: `POST /clientes`
 
 ```json
 { "nome": "Cliente 1", "clienteDesde": "2026-11-28" }
@@ -107,7 +110,7 @@ Os IDs abaixo consideram um banco vazio. Cadastre clientes e produtos antes dos 
 { "nome": "Cliente 2", "clienteDesde": "2026-05-21" }
 ```
 
-### 2. Produtos — `POST /produtos`
+### 2. Produtos: `POST /produtos`
 
 ```json
 { "nome": "Baozi de Carne Suína", "preco": 14.50, "estoque": true }
@@ -117,7 +120,7 @@ Os IDs abaixo consideram um banco vazio. Cadastre clientes e produtos antes dos 
 { "nome": "Baozi de Frango", "preco": 14.50, "estoque": true }
 ```
 
-### 3. Pedidos — `POST /pedidos`
+### 3. Pedidos: `POST /pedidos`
 
 ```json
 { "clienteId": 1, "produtoId": 1, "quantidade": 2 }
@@ -127,7 +130,7 @@ Os IDs abaixo consideram um banco vazio. Cadastre clientes e produtos antes dos 
 { "clienteId": 2, "produtoId": 2, "quantidade": 4 }
 ```
 
-### 4. Atualização completa — `PUT /produtos/1`
+### 4. Atualização completa: `PUT /produtos/1`
 
 ```json
 {
@@ -137,7 +140,7 @@ Os IDs abaixo consideram um banco vazio. Cadastre clientes e produtos antes dos 
 }
 ```
 
-### 5. Atualização parcial — `PATCH /produtos/1`
+### 5. Atualização parcial: `PATCH /produtos/1`
 
 ```json
 {
@@ -150,3 +153,4 @@ Para conferir o resultado, faça `GET /produtos/1`: o `preco` deve vir como `15.
 ## Autor
 
 **Leônidas de Souza Costa**
+ 
