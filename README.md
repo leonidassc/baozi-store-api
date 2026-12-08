@@ -27,7 +27,7 @@ CRUD completo para os três recursos:
 
 API monolítica com arquitetura MVC em camadas.
 
-![Arquitetura MVC em camadas](docs/images/diagrama-arquitetura.png)
+![Arquitetura MVC em camadas](<docs/images/diagrama-arquitetura.png" alt="Diagrama da arquitetura da Baozi Store" width="500">)
 
 
 ## Modelo de dados
