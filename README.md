@@ -23,13 +23,12 @@ CRUD completo para os três recursos:
 - Lombok
 - IntelliJ IDEA, DBeaver e Postman (desenvolvimento, banco de dados e testes)
 
-## Estrutura
+## Arquitetura
 
-| Camada | Responsabilidade |
-|---|---|
-| `model` | Entidades |
-| `repository` | Acesso ao banco de dados |
-| `controller` | Endpoints REST (JSON) |
+API monolítica com arquitetura MVC em camadas.
+
+![Arquitetura MVC em camadas](docs/images/diagrama-arquitetura.png)
+
 
 ## Modelo de dados
 
