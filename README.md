@@ -2,7 +2,7 @@
 
 API RESTful para a **Baozi Store**, uma loja fictícia de pãezinhos chineses recheados (baozi). Ela substitui as anotações manuais da loja e gerencia **clientes**, **produtos** e **pedidos**.
 
-Atividade Prática da disciplina **Desenvolvimento Web Back End**, do curso de Engenharia de Software da UNINTER.
+Projeto de estudo em Java e Spring Boot, com foco em desenvolvimento web back-end
 
 ## Funcionalidades
 
